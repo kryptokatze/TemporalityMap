@@ -1,0 +1,16 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "Code",
+    "modid": "temporalitymap",
+    "name": "Temporality Map",
+    "side": "Client",
+    "authors": [
+        "cooli2", 
+        "mbs"
+    ],
+    "description": "Adds a new map layer that shows the temporal stability heatmap layer",
+    "version": "0.0.1",
+    "dependencies": {
+        "game": "1.21.0"
+    }
+}
